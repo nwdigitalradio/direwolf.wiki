@@ -6,6 +6,6 @@ This repository is now set up for CI building using Travis CI.  While things are
 4.  Rebase our master on top of the new source:<br/>`git checkout master`<br/>`git rebase upstream/master`
 5.  Rebase the debian branch on top of the new source:<br/>`git checkout debian`<br/>`git rebase master`
 6.  Rebase the build branch on top of the new source:<br/>`git checkout travisci-armhf`<br/>`git rebase debian`
-7.  Push your changes back to the NWDR Repository:<br/>`git push --all`
+7.  Push your changes back to the NWDR Repository:<br/>`git push --all --force`
 
 When the travisci-armhf branch changes, Travis will automatically pick that up and begin the build process.  Current build times are around 15 minutes, and the packages will automatically be uploaded to our repository at packagecloud.io.
